@@ -1,0 +1,137 @@
+/*
+
+Required Style Rules:
+
+1. Font properties:
+   - font-size ◎
+   - font-style ◎
+   - font-weight ◎
+
+2. Text properties:
+   - color ◎
+   - text-align ◎
+
+3. Box model properties:
+   - margin ◎
+   - margin-top ◎^
+   - margin-bottom ◎^
+   - padding ◎
+   - padding-bottom ◎^
+   - padding-left ◎^
+
+4. Positioning properties:
+   - position ◎
+   - top ◎
+   - right ◎
+
+5. Background properties:
+   - background-color ◎
+
+6. Border properties:
+   - border ◎
+   - border-bottom ◎^
+   - border-left ◎^
+   - border-radius ◎^
+
+7. List properties:
+   - list-style-type ◎
+
+8. Pseudo-classes:
+   - :nth-child(odd) ◎
+   - :nth-child(even) ◎
+
+*/
+
+#top h1 {
+   background-color: #4A4A4A;
+   border-radius: 8px;
+   color: #FFFFFF;
+   padding: 15px;
+   margin: 25px 5px 25px;
+}
+
+.emoji {
+   position: relative;
+   float: right;
+   font-size: 32px;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    line-height: 1.6;
+    color: #333333;
+    max-width: 800px;
+    background-color: #f0f0f0;
+    margin: 0 auto;
+}
+
+section {
+   background-color: white;
+   box-shadow: 0 2px 5px rgba(0, 0, 0, 0.1);
+   padding: 8px 15px;
+   border-radius: 8px;
+   margin: 20px 5px;
+}
+
+section h2 {
+   font-weight: 600;
+   color: #2c3e50;
+   border-bottom: solid 2px #00A6ED;
+   margin: 10px 0px;
+   padding: 0px 0px 10px 0px;
+}
+
+#intro {
+   font-style: italic;
+}
+
+.specificity-list {
+   list-style-type: none;
+   display: flex;
+   flex-direction: column;
+   padding-left: 0;
+   margin: 8px 0px 25px;
+}
+.specificity-list li {
+   border-left: solid 4px #00A6ED;
+   padding: 5px;
+   margin: 5px;
+}
+
+.specificity-list li:nth-last-of-type(odd) {
+   background-color: #f3f3f3;
+}
+.specificity-list li:nth-last-of-type(even) {
+   background-color: #f9f9f9;
+}
+.specificity-list li span {
+   color: #e85241;
+   font-weight: bold;
+}
+
+#example {
+   font-family: monospace;
+   white-space: pre-wrap;
+   background-color: #e8f4f8;
+   border: solid 2px #a9cce3;
+   color: #777777;
+   border-radius: 8px;
+   display: flex;
+   padding: 20px 5px 10px;
+}
+
+#scroll-button {
+   text-decoration: none;
+   border-radius: 50%;
+   cursor: pointer;
+   z-index: 1000;
+   position: fixed;
+   font-size: 32px;
+   top: 690px;
+   right: 7px;
+}
+
+footer p {
+   text-align: center;
+   color: #777777;
+}
